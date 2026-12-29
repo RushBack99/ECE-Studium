@@ -1,0 +1,658 @@
+%----------------------------------------------------------------------------------------------
+%------------------------------     1. Lin Gleichungssysteme    -------------------------------
+%----------------------------------------------------------------------------------------------
+\section{Lineare Gleichungssysteme}
+
+
+%----------------------------------------------------------------------------------------------
+%------------------------------     1.1 Matritzen und Vektoren    -----------------------------
+%----------------------------------------------------------------------------------------------
+\subsection{Matritzen und Vektoren}
+\begin{tabular}{ll ll}
+	
+	Matrix: &  
+		$A = 
+		\begin{pmatrix}
+			a_{11}&a_{12}&a_{13}\\
+			a_{21}&a_{22}&a_{23}\\
+			a_{31}&a_{32}&a_{33}
+		\end{pmatrix}$ 
+		& 
+	Einheitsmatrix: &
+	 $I = E = 
+		\begin{pmatrix}
+			1&0&0\\
+			0&1&0\\
+			0&0&1
+		\end{pmatrix}$ 
+	\\
+	Zeilenvektor: &
+	$a = 
+	\begin{pmatrix}
+		a_1&a_2&a_n
+	\end{pmatrix}$ 
+	& 
+	Spaltenvektor:&
+	$Ax = b = 
+	\begin{pmatrix} 
+		b_1\\b_2\\b_3 
+	\end{pmatrix}$ 
+\end{tabular}
+
+\begin{tabular}{l lll}
+	Standardbasisvektoren: &
+	$ e_1= e_x =
+	\begin{pmatrix}	
+		1\\0\\0
+	\end{pmatrix},$ &
+	$ e_2= e_y =
+	\begin{pmatrix}
+		0\\1\\0
+	\end{pmatrix},$ &
+	$ e_3= e_z =
+	\begin{pmatrix}
+		0\\0\\1
+	\end{pmatrix}$
+\end{tabular}
+
+
+%----------------------------------------------------------------------------------------------
+%---------------------     1.2 Rechenregeln mit Matritzen und Vektoren    ---------------------
+%----------------------------------------------------------------------------------------------
+\subsection{Rechenregeln mit Matritzen und Vektoren}
+
+\subsubsection{Addition / Subtraktion}
+
+\begin{tabular}{ll}
+	Beschreibung für Spaltenvektoren 	& \textrightarrow\ gilt analog für Zeilenvektoren!	\\
+	Beschreibung nur für Addition 		& \textrightarrow\ gilt analog für Subtraktion!
+\end{tabular}
+
+\vspace{0.2cm}
+
+\begin{tabular}{lll}
+	$a = 
+	\begin{pmatrix} 
+		1\\2\\3 
+	\end{pmatrix}$ & 
+	$b = 
+	\begin{pmatrix} 
+		4\\5\\6
+	\end{pmatrix}$ &
+	$a+b = 
+	\begin{pmatrix} 
+		1+4\\2+5\\3+6 
+	\end{pmatrix}$ 
+	\\
+	\\
+	$A=
+	\begin{pmatrix}
+		1&2\\
+		3&4\\
+		5&6
+	\end{pmatrix}$ &
+	$ B=
+	\begin{pmatrix}
+		0&7\\
+		5&3\\
+		6&2
+	\end{pmatrix}$ &
+	$A+B=
+	\begin{pmatrix}
+		1+0&2+7\\
+		3+5&4+3\\
+		5+6&6+2
+	\end{pmatrix}$
+\end{tabular}
+
+
+		    
+\subsubsection{Multiplikation}
+
+%Vektor mal Faktor
+\begin{tabular}{ll}
+	$v = 
+	\begin{pmatrix}
+		1\\8\\4 
+	\end{pmatrix}$ &
+	$\lambda \cdot v = 
+	\begin{pmatrix} 
+		\lambda \cdot 1\\
+		\lambda \cdot 8\\
+		\lambda \cdot 4
+	\end{pmatrix}$ 
+\end{tabular}
+
+\vspace{0.2cm}
+
+%Matrix mal Faktor 
+\begin{tabular}{ll}
+	$D =
+	\begin{pmatrix}
+		6&1&2\\
+		5&4&0\\
+		4&1&9
+	\end{pmatrix}$ &
+	$\lambda \cdot D =
+	\begin{pmatrix}
+		\lambda \cdot 6 & \lambda \cdot 1 & \lambda \cdot 2 \\
+		\lambda \cdot 5 & \lambda \cdot 4 & \lambda \cdot 0 \\
+		\lambda \cdot 4 & \lambda \cdot 1 & \lambda \cdot 9
+	\end{pmatrix}$ 
+\end{tabular}
+
+\vspace{0.2cm}	
+
+% Matrix mal Vektor			
+$D \cdot v = 
+	\begin{pmatrix}
+		\color{red}6&\color{red}1&\color{red}2\\
+		5&4&0\\
+		4&1&9
+	\end{pmatrix}
+	\begin{pmatrix}
+		\color{blue}1\\
+		\color{blue}8\\
+		\color{blue}4
+	\end{pmatrix}
+	=
+	\begin{pmatrix}
+		{\color{red}6}\cdot{\color{blue}1}+
+		{\color{red}1}\cdot{\color{blue}8}+
+		{\color{red}2}\cdot{\color{blue}4}
+		\\
+		5\cdot{\color{blue}1}+
+		4\cdot{\color{blue}8}+
+		0\cdot{\color{blue}4}
+		\\
+		4\cdot{\color{blue}1}+
+		1\cdot{\color{blue}8}+
+		9\cdot{\color{blue}4}
+	\end{pmatrix}
+	=
+	\begin{pmatrix}
+		22\\37\\48
+	\end{pmatrix}$ 
+
+	\vspace{0.2cm}
+
+% Matrix mal Matrix
+\begin{tabular}{ll}
+	$A =
+	\begin{pmatrix}
+		\color{red}1&\color{red}2&\color{red}4\\
+		0&4&-1
+	\end{pmatrix}$, &
+	$B =
+	\begin{pmatrix}
+		\color{blue}-2&4\\
+		\color{blue}-4&-5\\
+		\color{blue}2&4
+	\end{pmatrix} $
+\end{tabular}
+	
+$A \cdot B =
+	\begin{pmatrix}
+		{\color{red}1}\cdot({\color{blue}-2})+{\color{red}2}\cdot({\color{blue}-4})+{\color{red}4}\cdot{\color{blue}2} &
+		{\color{red}1}\cdot 4+{\color{red}2}\cdot(-5)+{\color{red}4}\cdot 4\\
+		0\cdot ({\color{blue}-2})+4\cdot({\color{blue}-4})+(-1)\cdot {\color{blue}2} &
+		0\cdot 4+4\cdot(-5)+(-1)\cdot 4
+	\end{pmatrix}$
+
+
+\subsubsection{Division}
+			
+Divisionen von Matritzen werden durch eine \textbf{Multiplikation mit der inversen Matrix} durchgeführt.
+
+
+\subsubsection{Zusammenfassung / Erweiterung der Rechenregeln}
+   			
+\begin{tabular}{lll}
+	Symmetrie: 			& $ A = A^t$		 												\\   			
+	Orthagonalität: 	&  $ A A^t = A^t A = I $  			& $A^{-1} = A^t$				\\
+						& $A^t$ auch orthagonal 			& $\det(A) = \pm 1$ 			\\
+	Produkte: 			& \textbf{AB $\neq$ BA} 			& $(AB)C = A(BC)$				\\
+						& $IA = A = AI$  					& $A(B + C) = AB + AC$			\\
+						& $A (\lambda B) = (\lambda A) B$ 							\\
+	Transponiert: 		& $(AB)^t = B^t A^t $ 												\\
+	Inverse: 			& $A^{-1} A = I$ 					& $(AB)^{-1} = B^{-1} A^{-1} $ 	\\
+	Potenzen: 			& $(A^t)^{-1} = (A^{-1})^t $
+\end{tabular}
+
+
+%----------------------------------------------------------------------------------------------
+%--------------------------------     1.3 Tranponierte Matrix    ------------------------------
+%----------------------------------------------------------------------------------------------
+\subsection[Tranponierte Matrix]{Tranponierte Matrix $A^t$}
+
+Spiegelung an Diagonalen 
+
+\vspace{0.2cm}
+
+\begin{tabular}{ll}
+	$A=
+	\begin{pmatrix}
+		a&b&c\\
+		d&e&f\\
+		g&h&i
+	\end{pmatrix}$ &
+	$ A^t =
+	\begin{pmatrix}
+		a&d&g\\
+		b&e&h\\
+		c&f&i
+	\end{pmatrix}$ 
+\end{tabular}
+			
+
+%----------------------------------------------------------------------------------------------
+%----------------------------------     1.4 Inverse Matrix    ---------------------------------
+%----------------------------------------------------------------------------------------------
+\subsection[Inverse Matrix]{Inverse Matrix $A^{-1}$}
+
+Die Inverse Matrix ist \textbf{nur für quadratische Matritzen} definiert.
+
+Die Inverse Matrix kann durch das Gauss-Verfahren oder mit dem Entwicklungssatz berechnet werden.
+
+\begin{tabular}{ll}
+	1. Gauss: & 
+	$A^{-1}$ \quad 
+	\begin{tabular}{|c|c|}
+		\hline
+			$A$ & $I$ \\
+		\hline
+	\end{tabular} 
+	\quad $\underrightarrow{\text{Gauss}}$ \quad 
+	\begin{tabular}{|c|c|}
+	\hline
+		$I$ & $A^{-1}$ \\
+	\hline
+	\end{tabular} 
+	\\
+	\\
+	2. Entwicklungssatz: &
+	$A^{-1} = \frac{1}{\det(A)} \cdot \mathrm{adj}(A)$ \quad für $\det(A) \neq 0$
+\end{tabular}
+
+
+\example{Entwicklungssatz für 2 x 2 Matritzen}
+
+$A^{-1} = \frac{1}{ad-bc} \cdot 
+	\begin{pmatrix}
+		d  & -b \\
+		-c & a 
+	\end{pmatrix} $  für $\det(A) \neq 0$
+
+\columnbreak
+%----------------------------------------------------------------------------------------------
+%----------------------     1.5 Lineares Gleichungssystem als Matrix    -----------------------
+%----------------------------------------------------------------------------------------------
+\subsection{Lineares Gleichungssystem als Matrix}
+
+Ein Lineares Gleichungssystem kann als Matrix geschrieben werden. Dies soll anhand des folgenden Beispiels erklärt werden:
+			
+\example{Lineares Gleichungssystem als Matrix}
+
+\begin{tabular}{rclcr}
+	$x$		& $+$ 	& $3 \, y$ 	& $=$ 	& $1$	\\
+	$-x$ 	& $+$ 	& $5 \, y$ 	& $=$ 	& $-1$  
+\end{tabular} 
+
+\vspace{0.2cm}
+
+Das Gleichungssystem wird in eine Matrix abgefüllt:
+\vspace{0.2cm}
+
+\begin{tabular}[h]{|c c | c|}
+	\hline
+	$x$  & $y$ & $b$	\\
+	\hline
+	$1$  & $3$ & $1$ 	\\
+	$-1$ & $5$ & $-1$ 	\\
+	\hline
+\end{tabular}
+			
+			
+\subsubsection{Lineare Gleichungssysteme lösen}
+
+\begin{itemize}
+	\item Gauss-Algorithmus
+	\item Inverse Matrix $x = A^{-1} \cdot b$
+	\item Cramersche Regel
+\end{itemize}
+	
+
+%----------------------------------------------------------------------------------------------
+%-------------------------------     1.6 Gauss-Algorithmus    ---------------------------------
+%----------------------------------------------------------------------------------------------			
+\subsection{Gauss-Algorithmus}
+
+Die aktuelle Zeile wird durch das \crd{Pivot-Element} ($\neq 0$) geteilt. 
+\vspace{0.1cm}
+
+\begin{minipage}[t]{0.4\columnwidth}
+	\renewcommand{\arraystretch}{1.4}
+	\begin{tabular}[h]{|c c | c|}
+		\hline
+		$x$		& $y$	&		\\
+		\hline
+		\tikz[baseline=(X.base)] \node[draw=red,thick, circle,inner sep=2pt] (X) {$2$}; & $6$	& $2$ 	\\
+		$-1$	& $5$ 	& $-1$ 	\\
+		\hline
+	\end{tabular}
+	\renewcommand{\arraystretch}{1}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.58\columnwidth}
+	\renewcommand{\arraystretch}{1.4}
+	\begin{tabular}[h]{|c c | c|}
+		\hline
+		$x$			& $y$	&		\\
+		\hline
+		$\crd{1}$ 	& $3$	& $1$ 	\\
+		$-1$		& $5$ 	& $-1$ 	\\
+		\hline
+	\end{tabular}
+	\renewcommand{\arraystretch}{1}
+\end{minipage}
+
+\vspace{0.2cm}
+		
+Anschliessend werden alle Spalten unterhalb des Pivots auf \cbl{$0$} gesetzt, indem man das $x$-Fache der neuen "Pivot- Zeile" 
+von der entsprechenden Zeile subtrahiert / addiert. 
+\vspace{0.1cm}
+
+\begin{minipage}[t]{0.4\columnwidth}
+	\renewcommand{\arraystretch}{1.4}
+	\begin{tabular}[h]{|c c | c|}
+		\hline
+		$x$			& $y$	&		\\
+		\hline
+		$1$ 		& $3$	& $1$ 	\\
+		\tikz[baseline=(X.base)]{\node[inner sep=3pt, outer sep=0pt] (n) {$-1$};
+        \draw[blue,thick] (n.south west) -- (n.north west) -- (n.north east) -- (n.south east);}
+					& $5$ 	& $-1$ 	\\
+		\hline
+	\end{tabular}
+	\renewcommand{\arraystretch}{1}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.58\columnwidth}
+	\renewcommand{\arraystretch}{1.4}
+	\begin{tabular}[h]{|c c | c|}
+		\hline
+		$x$			& $y$	&		\\
+		\hline
+		$1$ 		& $3$	& $1$ 	\\
+		$\cbl{0}$	& $8$ 	& $0$ 	\\
+		\hline
+	\end{tabular}
+	\renewcommand{\arraystretch}{1}
+\end{minipage}
+
+\vspace{0.2cm}
+
+Schritt 1 und Schritt 2 wiederholen, bis nur noch 1en auf der Diagonalen stehen.
+\vspace{0.1cm}
+
+\begin{minipage}[t]{0.4\columnwidth}
+	\renewcommand{\arraystretch}{1.4}
+	\begin{tabular}[h]{|c c | c|}
+		\hline
+		$x$			& $y$	&		\\
+		\hline
+		$1$ 		& $3$	& $1$ 	\\
+		$0$			& \tikz[baseline=(X.base)] \node[draw=red,thick, circle,inner sep=2pt] (X) {$8$}; 	& $0$ 	\\
+		\hline
+	\end{tabular}
+	\renewcommand{\arraystretch}{1}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.58\columnwidth}
+	\renewcommand{\arraystretch}{1.4}
+	\begin{tabular}[h]{|c c | c|}
+		\hline
+		$x$			& $y$		&		\\
+		\hline
+		$1$ 		& $3$		& $1$ 	\\
+		$0$			& $\crd{1}$ & $0$ 	\\
+		\hline
+	\end{tabular}
+	\renewcommand{\arraystretch}{1}
+\end{minipage}
+
+\vspace{0.2cm}
+
+Wenn nur noch 1en auf der Diagonale stehen muss nur doch die blaue Operation durchgeführt werden (Rückwärts-Einsetzen)
+\vspace{0.1cm}
+
+\begin{minipage}[t]{0.4\columnwidth}
+	\renewcommand{\arraystretch}{1.4}
+	\begin{tabular}[h]{|c c | c|}
+		\hline
+		$x$			& $y$		&		\\
+		\hline
+		$1$ 		& 
+					  \tikz[baseline=(X.base)]{\node[inner sep=3pt, outer sep=0pt] (n) {$3$};
+					  \draw[blue,thick] (n.north west) -- (n.south west) -- (n.south east) -- (n.north east);}
+								& $1$ 	\\
+		$0$			& $1$ 		& $0$ 	\\
+		\hline
+	\end{tabular}
+	\renewcommand{\arraystretch}{1}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.58\columnwidth}
+	\renewcommand{\arraystretch}{1.4}
+	\begin{tabular}[h]{|c c | c|}
+		\hline
+		$x$			& $y$		&		\\
+		\hline
+		$1$ 		& $\cbl{0}$	& $1$ 	\\
+		$0$			& $1$ 		& $0$ 	\\
+		\hline
+	\end{tabular}
+	\renewcommand{\arraystretch}{1}
+\end{minipage}
+
+
+%----------------------------------------------------------------------------------------------
+%---------------------------------     1.7 Lösungsmenge    ------------------------------------
+%----------------------------------------------------------------------------------------------		
+\subsection{Lösungsmenge}
+\label{Lösungsmenge}
+Wenn es unendlich viele Lösungen gibt kann die Lösungsmenge folgendermassen angegeben werden
+
+\textbf{\textrightarrow\ Vorzeichenwechsel bei frei wählbaren Variablen beachten!}
+\vspace{0.2cm}
+
+\hfill
+\begin{minipage}[t]{0.3\columnwidth}
+	\renewcommand{\arraystretch}{1.4}
+	\begin{tabular}[h]{|c c c c| c|}
+		\hline
+		$x$			& $y$		& $z$		& $w$		& 	\\
+		\hline
+		$1$			& $0$		& $4$		& $6$		& $1$	\\
+		$0$			& $1$		& $2$		& $2$		& $5$	\\
+		$0$			& $0$		& $0$		& $0$		& $0$	\\
+		$0$			& $0$		& $0$		& $0$		& $0$	\\
+		\hline
+	\end{tabular}
+	\renewcommand{\arraystretch}{1}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.65\columnwidth}
+	\renewcommand{\arraystretch}{1.4}
+	\begin{tabular}[h]{l}
+		$\mathbb{L} =
+		\left\{
+		\begin{pmatrix}
+		x\\
+		y\\
+		z\\
+		w
+		\end{pmatrix}
+		\;=\;
+		\begin{pmatrix}
+		1\\
+		5\\
+		0\\
+		0
+		\end{pmatrix} + \crd{z} \cdot
+		\begin{pmatrix}
+		-4\\
+		-2\\
+		\crd{1}\\
+		0
+		\end{pmatrix} + \crd{w} \cdot
+		\begin{pmatrix}
+		-6\\
+		-2\\
+		0\\
+		\crd{1}
+		\end{pmatrix}
+		\;\middle|\; z, w \in \mathbb{R}
+		\right\}$
+	\end{tabular}
+	\renewcommand{\arraystretch}{1}
+\end{minipage}
+
+
+%----------------------------------------------------------------------------------------------
+%------------------------------     1.8 Rang einer Matrix    ----------------------------------
+%----------------------------------------------------------------------------------------------
+\subsection{Rang einer Matrix}
+		
+Anzahl linear unabhängiger Zeilen / Spalten entspricht der Anzahl eindeutig bestimmbarer Variablen 
+
+\renewcommand{\arraystretch}{1.3}
+\[
+\begin{tikzpicture}
+\node (m) {
+$
+	\begin{tabular}[h]{| c | c | c |}
+		\hline
+		$1 \quad \cdots \quad 0$			& $\cdgn{* \quad \cdots \quad *}$			& $*$			\\
+		$\vdots \quad \ddots \quad \vdots$	& $\cdgn{\vdots \quad \ddots \quad \vdots}$	& $\vdots$		\\
+		$0 \quad \cdots \quad 1$			& $\cdgn{* \quad \cdots \quad *}$			& $*$			\\
+		\hline
+		$0 \quad \cdots \quad 0$			& $0 \quad \cdots \quad 0$					& $\crd{*}$			\\
+		$\vdots \quad \ddots \quad \vdots$	& $\vdots \quad \ddots \quad \vdots$		& $\crd{\vdots}$		\\
+		$0 \quad \cdots \quad 0$			& $0 \quad \cdots \quad 0$					& $\crd{*}$			\\
+		\hline
+	\end{tabular}
+	$
+};
+
+\renewcommand{\arraystretch}{1}
+% top braces
+\draw[decorate,decoration={brace,amplitude=3pt}]
+($(m.north west)+(0.1,0)$) -- ($(m.north)+( -0.285,0)$)
+node[midway,above=2pt]{Rang $A$};
+
+\cdgn{\draw[decorate,decoration={brace,amplitude=3pt}]
+($(m.north)+(-0.275,0)$) -- ($(m.north east)+(-0.7,0)$)
+node[midway,above=2pt]{
+	\begin{tabular}{c}
+		frei wählbare\\
+		Variablen
+	\end{tabular}};}
+
+
+% bottom label
+\draw[decorate,decoration={brace,amplitude=3pt}]
+  	($(m.north east)+(-0.7,-3.3)$) -- ($(m.north west)+(0.1,-3.3)$) 
+  	node[midway,below=4pt] {$n$ Unbekannte};
+
+% left label
+\draw[decorate,decoration={brace,amplitude=3pt}]
+  	($(m.south west)+(0,0.12)$) -- ($(m.north west)+(0,-0.13)$)
+  	node[midway, xshift=-8pt, rotate=90] {$m$ Gleichungen};
+
+% right label
+\draw[decorate,decoration={brace,amplitude=3pt}]
+  	($(m.north east)+(0,-0.13)$) -- ($(m.south east)+(0,1.65)$)
+  	node[midway, right=4pt] {Lösung, falls sie existiert};
+
+\crd{\draw[decorate,decoration={brace,amplitude=3pt}]
+  	($(m.north east)+(0,-1.65)$) -- ($(m.south east)+(0,0.12)$)
+  	node[midway, right=4pt] {lösbar falls $= 0$};}
+\end{tikzpicture}
+\]
+
+\begin{tabular}{l c l}
+	Eindeutige Lösung			& 	$\Longrightarrow$	&	$rang(A) = n$\\
+	Unendlich viele Lösungen	&	$\Longrightarrow$	&	$rang(A) < n$\\
+	Keine Lösungen				&	$\Longrightarrow$	&	$rang(A) < rang(A|b)$\\
+\end{tabular}
+\vspace{1em}
+
+Elementare Zeilenumformungen ändern den Rang nicht.
+Deshalb bestimmt man den Rang immer über Gauß-Elimination.
+
+
+%----------------------------------------------------------------------------------------------
+%-------------------------     1.9 Lineares Gleichungssystem    -------------------------------
+%----------------------------------------------------------------------------------------------
+\subsection[Lineares Gleichungssystem]{Lineares Gleichungssystem $A \cdot x = b$}	
+
+Ein lineares Gleichungssystem entstspricht dem Produkt aus Matrix mal Vektor.
+
+\begin{tabular}{l}
+	Gleichungsystem:
+\end{tabular}\\
+\begin{tabular}{lllll l l l l l l l}
+	&&&&& $ a_{11} \cdot x_1$ & $+$ & $a_{12} \cdot x_2$ & $+$ & $a_{13} \cdot x_3$ & $=$ & $b_1$\\
+	&&&&& $ a_{21} \cdot x_1$ & $+$ & $a_{22} \cdot x_2$ & $+$ & $a_{23} \cdot x_3$ & $=$ & $b_2$\\
+	&&&&& $ a_{31} \cdot x_1$ & $+$ & $a_{32} \cdot x_2$ & $+$ & $a_{33} \cdot x_3$ & $=$ & $b_3$\\
+\end{tabular}\\\\
+
+\[
+\begin{pmatrix}
+		a_{11}	&	a_{12}	&	a_{13}\\
+		a_{21}	&	a_{22}	&	a_{23}\\
+		a_{31}	&	a_{32}	&	a_{33}\\
+\end{pmatrix}
+\cdot
+\begin{pmatrix}
+		x_1\\
+		x_2\\
+		x_3\\
+\end{pmatrix}
+=
+\begin{pmatrix}
+		b_1\\
+		b_2\\
+		b_3\\
+\end{pmatrix}
+\quad \Rightarrow \quad Ax=b
+\]
+
+Dieses Gleichungssystem bestitz die Lösung
+$$x = A^{-1} \cdot b$$
+
+
+%----------------------------------------------------------------------------------------------
+%-------------------------     1.10 Homogene / Inhomogene LGS    ------------------------------
+%----------------------------------------------------------------------------------------------		
+\subsection{Homogene / Inhomogene LGS}
+		
+\begin{tabular}{ll}
+	Inhomogen: 	& $Ax = b$ \\
+	Homogen: 	& $Ax = 0$ 
+\end{tabular}
+
+
+%----------------------------------------------------------------------------------------------
+%-------------------------     1.11 Reguläre / Singuläre Matrix    ----------------------------
+%----------------------------------------------------------------------------------------------	
+\subsection{Reguläre / Singuläre Matrix}
+
+Die Begriffe sind nur für quadratische Matritzen definiert! 
+\vspace{0.2cm}
+
+\begin{tabular}{lll}
+	Regulär: 	& genau 1 Lösung 			& $\Rightarrow \quad \det(A) \neq 0$ \\
+	Singulär: 	& 0 oder $\infty$ Lösungen 	& $\Rightarrow \quad \det(A) = 0$ 	\\
+\end{tabular}
