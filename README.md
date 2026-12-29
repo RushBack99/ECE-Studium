@@ -6,7 +6,7 @@ Click the link below to open the PDF direcly:
 >Lineare Algebra &nbsp; [LinAlg](./semester1/LinAlg/main.pdf) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Komplexe Zahlen und Fourierreihen: coming soon&nbsp; 
 
 ## Analysis:   
->Analysis 1a: Grenzwerte &nbsp;&nbsp;&nbsp; [An1a](./01_Semester1/Analysis1a/Analysis1a.pdf) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Analysis 2a: Integralrechnen: coming soon &nbsp;   
+>Analysis 1a: Grenzwerte &nbsp;&nbsp;&nbsp; [An1a](./01_Semester1/Analysis1a/An1a.pdf) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Analysis 2a: Integralrechnen: coming soon &nbsp;   
 Analysis 1b: Ableitungen &nbsp; [An1b](./semester1/An1b/main.pdf) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Analysis 2b: coming soon &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
 
 ## Elektrotechnik: 
@@ -20,8 +20,8 @@ Programmieren in C++: coming soon &nbsp;
 
 ## Hinweise zum Ausdrucken der Zusammenfassung
 
-- Landscape Drücken [Print](Landscape.md)
-- Booklet Drücken [Print](Booklet.md)
+- Landscape Drücken [Print](./00_Printing/Landscape.md)
+- Booklet Drücken [Print](./00_Printing/Booklet.md)
 
 ## Hinweise zur Zusammenfassung
 
