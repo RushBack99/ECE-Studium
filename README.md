@@ -1,0 +1,54 @@
+# Welcome to Electrical and Computer Engineering
+
+Click the link below to open the PDF direcly:
+
+## Lineare Algebra:   
+>Lineare Algebra &nbsp; [LinAlg](./semester1/LinAlg/main.pdf) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Komplexe Zahlen und Fourierreihen: coming soon&nbsp; 
+
+## Analysis:   
+>Analysis 1a: Grenzwerte &nbsp;&nbsp;&nbsp; [An1a](./semester1/An1a/main.pdf) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Analysis 2a: Integralrechnen: coming soon &nbsp;   
+Analysis 1b: Ableitungen &nbsp; [An1b](./semester1/An1b/main.pdf) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Analysis 2b: coming soon &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+
+## Elektrotechnik: 
+>Elektrotechnik 1: DC Netzwerke: coming soon &nbsp;   
+Elektrotechnik 2: Feld Theorie: coming soon &nbsp;&nbsp;&nbsp;&nbsp; 
+
+## Programmieren:
+>Programmieren in C: coming soon &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Python: coming soon &nbsp;  
+Programmieren in C++: coming soon &nbsp;  
+
+
+## Hinweise zum Ausdrucken der Zusammenfassung
+
+- Landscape Drücken [Print](Landscape.md)
+- Booklet Drücken [Print](Booklet.md)
+
+## Hinweise zur Zusammenfassung
+
+Die auf der Zusammenfassung angegebenen Seitenzahlen der Analysis beziehen sich auf [Bronstein](https://www.galaxus.ch/de/s18/product/taschenbuch-der-mathematik-bronstein-deutsch-gerhard-musiol-heiner-muehlig-ilja-n-bronstein-2020-fac-16415453?offertype=retail&offerid=406802&utm_source=google&utm_medium=cpc&utm_campaign=PMax%3A+PROD_CH_SSC_Cluster_7%28C%29&campaignid=20448036879&adtype=pla&adgroupid=&adid=&dgCidg=Cj0KCQiA2bTNBhDjARIsAK89wlHYTewO7vamEl5E80RKpzf1mFewiDc7Ms3RMiTs0WVdRkRjDOIZcDwaAqQREALw_wcB&dgCidg=Cj0KCQiA2bTNBhDjARIsAK89wlHYTewO7vamEl5E80RKpzf1mFewiDc7Ms3RMiTs0WVdRkRjDOIZcDwaAqQREALw_wcB&gclsrc=aw.ds&gad_source=1&gad_campaignid=19973634931&gclid=Cj0KCQiA2bTNBhDjARIsAK89wlHYTewO7vamEl5E80RKpzf1mFewiDc7Ms3RMiTs0WVdRkRjDOIZcDwaAqQREALw_wcB).
+
+
+
+## Fehler melden...
+
+Fehler dürfen gerne in einem neuen [Issue](https://github.com/RushBack99/ECE/issues) gemeldet werden.
+
+
+## Informationen zum Template
+
+Die 1. Version der Zusammenfassung basiert auf einem LaTeX-Template der ETH Zürich (Studiengang Elektrotechnik und Informationstechnologie). \
+Der Urheber des Templates konnte allerdings nicht ermittelt werden.
+
+Die 2. Version der Zusammenfassung basiert auf dem [Template](https://github.com/P4ntomime/TeXFoSaTemplate) von [P4ntomime](https://github.com/P4ntomime).
+
+
+## Lizenz-Informationen
+
+Für die Zusammenfassung gilt die [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de) Lizenz.
+
+
+## Credits
+
+- An1a Inhalte stammen von [Simone Stitz](https://gitlab.com/sstitz)  
+- An1b Inhalte stammen von [Simone Stitz](https://gitlab.com/sstitz)
+- LinAlg Inhalte stammen von [Simone Stitz](https://gitlab.com/sstitz)
