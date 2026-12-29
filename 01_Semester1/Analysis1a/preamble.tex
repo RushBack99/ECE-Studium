@@ -45,6 +45,7 @@
 \usepackage[explicit]{titlesec}     % custom section titles
 \usepackage{datetime2}              % custom date format for versioning
 \usepackage{arydshln}               % dashed/dotted lines in tables
+\usepackage{hyperref}
 
 % ========================================== BASIC SETUP ==========================================
 % --------------------------------------- DOCUMENT SETTINGS ---------------------------------------
@@ -229,6 +230,10 @@
 \newcommand{\example}[1]{\subsubsection*{Beispiel: #1}}
 % custom command for signum function
 \newcommand{\sgn}{\mathrm{sgn}}
+% custom command for Link
+\newcommand{\AnalysisOneA}{%
+    \href{https://github.com/RushBack99/ECE-Studium/blob/main/01_Semester1/An1a/An1a.pdf}{Analysis 1a}%
+}
 % ----------------------------------- CUSTOM TABULAR SPECIFIERS -----------------------------------
 % centered fixed width column type
 \newcolumntype{P}[1]{>{\centering\arraybackslash}p{#1}}
@@ -416,7 +421,7 @@
                         \normalfont\Huge\bfseries\title{}\\[1mm]
                         \normalfont\Large\semester\ --\ \dozent{}\\
                         \large Autoren:\ \author{}\\[1mm]
-                        \myul{\url{\repo}}
+                        \myul{\repo}
                     \end{minipage}\par
                     \section*{\contentsname}
                     \group_begin:
@@ -442,7 +447,7 @@
                         \normalfont\Huge\bfseries\title{}\\[1mm]
                         \normalfont\Large\semester\ --\ \dozent{}\\
                         \large Autoren:\ \author{}\\[1mm]
-                        \normalsize\myul{\url{\repo}}
+                        \normalsize\myul{\repo}
                     \end{minipage}\par
                 }
             }
@@ -454,7 +459,7 @@
                     \normalfont\huge\semester\ --\ \dozent{}\\
                     \Large Autoren:\\
                     \Large\author{}\\[2mm]
-                    \normalsize\myul{\url{\repo}}\\[2mm]
+                    \normalsize\myul{\repo}\\[2mm]
                     \qrcode[level=L, 
 
                             version=0,
@@ -490,7 +495,7 @@
             \normalfont\Huge\bfseries\title{}\\
             \normalfont\Large\semester\ --\ \dozent{}\\
             \large Autoren:\ \author{}\\
-            \normalsize\myul{\url{\repo}}
+            \normalsize\myul{\repo}
         \end{minipage}\par % \par needed or else there is an underfull hbox warning
         \str_if_eq:eeT {\str_lowercase:f\enableToC}{true}
         {
